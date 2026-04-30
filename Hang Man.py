@@ -65,7 +65,7 @@ hangman = ['''
 =========''']
 
 clear_screen()
-words = ['hard', 'train', 'sudan', 'mindest']
+words = ['hard', 'train', 'sudan', 'mindset']
 random_word = random.choice(words)
 spaces = ['_'] * len(random_word)
 
@@ -80,7 +80,7 @@ while '_' in spaces and tries > 0:
     user_guess = input('Guess a letter please: ').lower()
     if user_guess in gussed_letters:
 
-        print('You already gussed this letter!')
+        print('You already guessed this letter!')
         print(f'You have {tries} more tries')
         continue
 
